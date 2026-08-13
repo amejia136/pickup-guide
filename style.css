@@ -1,0 +1,568 @@
+body{
+
+    margin:0;
+
+    background:#f4f4f4;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.container{
+
+    width:90%;
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-top:60px;
+
+    text-align:center;
+
+}
+
+h1{
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+p{
+
+    font-size:22px;
+
+    margin-bottom:35px;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:18px;
+
+    margin-bottom:15px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#2E8B57;
+
+    color:white;
+
+}
+
+button:hover{
+
+    background:#256f47;
+
+}
+
+.instructions-page {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto 60px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.instructions-page h1 {
+    text-align: center;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+.instructions-page h2 {
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+.instructions-page li {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.phone-section {
+    margin: 30px 0;
+    font-size: 20px;
+}
+
+.phone-number {
+    display: block;
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 5px;
+    color: black;
+    text-decoration: none;
+}
+
+.important-box {
+    margin-top: 30px;
+    padding: 20px;
+    background: #f3f3f3;
+    border-left: 6px solid #222;
+    border-radius: 8px;
+}
+
+.important-box h3 {
+    margin-top: 0;
+}
+
+.image-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.image-card {
+    text-align: center;
+}
+
+.image-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.call-button {
+    display: block;
+    margin-top: 30px;
+    padding: 18px;
+    text-align: center;
+    background: #2e8b57;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.back-button {
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+@media (max-width: 700px) {
+
+    .instructions-page {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .instructions-page h1 {
+        font-size: 24px;
+    }
+
+    .instructions-page h2 {
+        font-size: 17px;
+    }
+
+    .instructions-page li {
+        font-size: 17px;
+    }
+
+    .image-section {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.action-box {
+    padding: 14px 18px;
+    margin: 10px 0;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    border: 2px solid rgba(0,0,0,0.08);
+}
+
+.phone-box {
+    background: #dbeafe;
+    color: #1e3a8a;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.green-box {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.yellow-box {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.orange-box {
+    background: #ffedd5;
+    color: #9a3412;
+}
+
+.red-box {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* ----------------------------- */
+/* CALL STORE CARD */
+/* ----------------------------- */
+
+.call-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-top:15px;
+
+    padding:16px;
+
+    border-radius:18px;
+
+    background:#2E8B57;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.25s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.call-card:hover{
+
+    transform:translateY(-3px);
+
+    background:#257347;
+
+}
+
+.call-icon{
+
+    font-size:45px;
+
+}
+
+.call-info{
+
+    text-align:left;
+
+}
+
+.call-info h2{
+
+    margin:0;
+
+    font-size:20px;
+
+}
+
+.call-info p{
+
+    margin:8px 0;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+.call-info span{
+
+    font-size:15px;
+
+    opacity:.9;
+
+}
+
+.map-help-section {
+    margin-top: 30px;
+    padding: 22px;
+    text-align: center;
+    background: #f3f6ff;
+    border: 2px solid #d7e2ff;
+    border-radius: 16px;
+}
+
+.map-help-section h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.map-help-section p {
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.live-map-button {
+    display: block;
+    padding: 18px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.live-map-button:hover {
+    background: #1d4ed8;
+}
+
+/* ----------------------------- */
+/* TOP BAR */
+/* ----------------------------- */
+
+.top-bar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+.language-picker{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.language-icon{
+
+    font-size:26px;
+
+    color:#2563eb;
+
+}
+
+#languageSelect{
+
+    padding:10px 14px;
+
+    font-size:16px;
+
+    border-radius:10px;
+
+    border:2px solid #ddd;
+
+    background:white;
+
+    cursor:pointer;
+
+}
+
+#languageSelect:hover{
+
+    border-color:#2563eb;
+
+}
+
+.speech-helper {
+    margin-top: 25px;
+    padding: 22px;
+    background: #f5f7fa;
+    border: 2px solid #dfe4ea;
+    border-radius: 16px;
+}
+
+.speech-helper h3 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.speech-helper label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+#parkingSpot,
+#orderNames {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    font-size: 17px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+.generated-phrase {
+    margin-top: 20px;
+    padding: 16px;
+    background: white;
+    border-radius: 10px;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.speak-button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.speak-button:hover {
+    background: #1d4ed8;
+}
+
+.input-help {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.generated-phrase {
+    text-align: left;
+}
+
+#promptLabel {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #666;
+}
+
+#generatedPhrase {
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.speech-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.speech-buttons .speak-button {
+    margin-top: 0;
+}
+
+.slow-button {
+    background: #475569;
+}
+
+.slow-button:hover {
+    background: #334155;
+}
+
+@media (max-width: 600px) {
+
+    .speech-buttons {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+#languageSearch {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 18px;
+
+    font-size: 19px;
+
+    border: 2px solid #cccccc;
+    border-radius: 10px;
+
+    margin-bottom: 30px;
+
+    outline: none;
+}
+
+#languageSearch:focus {
+    border-color: #2E8B57;
+}
+
+.brand-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.store-logo {
+    display: block;
+    width: 220px;
+    max-width: 70%;
+    height: auto;
+    margin: 0 auto 15px auto;
+}
+
+.brand-header h1 {
+    margin-top: 5px;
+    margin-bottom: 18px;
+}
+
+.delivery-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.delivery-logo {
+    width: 115px;
+    max-height: 55px;
+    object-fit: contain;
+}
+
+.instruction-brand-header {
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 600px) {
+
+    .store-logo {
+        width: 175px;
+    }
+
+    .delivery-logos {
+        gap: 15px;
+    }
+
+    .delivery-logo {
+        width: 85px;
+        max-height: 42px;
+    }
+}

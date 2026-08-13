@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>English Pickup Instructions</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="instructions-page">
+
+        <div class="top-bar">
+
+            <a href="index.html" class="back-button">
+                ← Back
+            </a>
+
+            <div class="language-picker">
+
+                <span class="language-icon">🌐</span>
+
+                <select id="languageSelect">
+
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="ht">Kreyòl Ayisyen</option>
+                    <option value="zh">中文</option>
+                    <option value="bn">বাংলা</option>
+                    <option value="ur">اردو</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="ar">العربية</option>
+                    <option value="ru">Русский</option>
+                    <option value="pt">Português</option>
+                    <option value="fr">Français</option>
+                    <option value="ko">한국어</option>
+                    <option value="pl">Polski</option>
+                    <option value="it">Italiano</option>
+                    <option value="tr">Türkçe</option>
+                    <option value="vi">Tiếng Việt</option>
+                    <option value="pa">ਪੰਜਾਬੀ</option>
+                    <option value="gu">ગુજરાતી</option>
+                    <option value="ne">नेपाली</option>
+                    <option value="tl">Tagalog</option>
+
+                    <option value="ka">ქართული</option>
+                    <option value="uk">Українська</option>
+                    <option value="ro">Română</option>
+                    <option value="el">Ελληνικά</option>
+                    <option value="he">עברית</option>
+                    <option value="fa">فارسی</option>
+                    <option value="ps">پښتو</option>
+                    <option value="am">አማርኛ</option>
+                    <option value="so">Soomaali</option>
+                    <option value="sw">Kiswahili</option>
+
+                    <option value="ja">日本語</option>
+                    <option value="th">ไทย</option>
+                    <option value="lo">ລາວ</option>
+                    <option value="km">ខ្មែរ</option>
+                    <option value="id">Bahasa Indonesia</option>
+                    <option value="ms">Bahasa Melayu</option>
+                    <option value="ta">தமிழ்</option>
+                    <option value="te">తెలుగు</option>
+                    <option value="mr">मराठी</option>
+                    <option value="cs">Čeština</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <h1 id="pageTitle">ORDER PICKUP INSTRUCTIONS</h1>
+
+        <div class="brand-header instruction-brand-header">
+
+            <img src="images/stop-and-shop.png" alt="Stop & Shop" class="store-logo">
+
+            <div class="delivery-logos">
+
+                <img src="images/instacart-logo.png" alt="Instacart" class="delivery-logo">
+
+                <img src="images/uber-eats-logo.png" alt="Uber Eats" class="delivery-logo">
+
+                <img src="images/doordash-logo.png" alt="DoorDash" class="delivery-logo">
+
+            </div>
+
+        </div>
+
+        <h2 id="warning">DO NOT COME INSIDE THE STORE TO PICK UP ORDERS.</h2>
+
+        <ol>
+            <li id="step1">
+                <strong>Go to the LEFT side of the Stop & Shop parking lot.</strong>
+            </li>
+
+            <li id="step2">
+                Look for the parking spaces with
+                <strong>GREEN NUMBERED SIGNS (1–6).</strong>
+            </li>
+
+            <li id="step3">
+                <strong>Park in one of these spaces.</strong>
+            </li>
+
+            <li id="step4">
+                Follow the instructions on the green sign and
+                <strong>call the store.</strong>
+            </li>
+        </ol>
+
+        <div class="phone-section">
+
+            <strong id="storePhone">Store Phone Number:</strong>
+
+            <a href="tel:6313518356" class="call-card">
+
+                <div class="call-icon">
+                    📞
+                </div>
+
+                <div class="call-info">
+
+                    <h2 id="callStore">CALL STORE</h2>
+
+                    <p>631-351-8356</p>
+
+                    <span id="tapToCall">
+                        Tap to call the Pickup Department
+                    </span>
+
+                </div>
+
+            </a>
+
+        </div>
+
+        <ol start="5">
+
+            <li>
+
+                <span id="whenCalling">When you call:</span>
+
+                <div class="action-box green-box" id="press0">
+                    Press 0
+                </div>
+
+                <div class="action-box green-box" id="press1">
+                    Then press 1
+                </div>
+
+                <div class="action-box yellow-box" id="stayOnPhone">
+                    Stay on the phone until someone answers.
+                </div>
+
+            </li>
+
+        </ol>
+
+        <!-- KEEP ALL OF YOUR EXISTING SPEECH HELPER CODE HERE -->
+        <div class="speech-helper">
+
+            <h3 id="speechHelpTitle">
+                Need help speaking English?
+            </h3>
+
+            <p id="speechHelpDescription">
+                Enter your parking spot and the name(s) on the order.
+            </p>
+
+            <label for="parkingSpot" id="parkingSpotLabel">
+                Parking Spot:
+            </label>
+
+            <select id="parkingSpot">
+                <option value="" id="selectSpotOption">Select spot</option>
+                <option value="1" id="spot1Option">Spot 1</option>
+                <option value="2" id="spot2Option">Spot 2</option>
+                <option value="3" id="spot3Option">Spot 3</option>
+                <option value="4" id="spot4Option">Spot 4</option>
+                <option value="5" id="spot5Option">Spot 5</option>
+                <option value="6" id="spot6Option">Spot 6</option>
+            </select>
+
+            <label for="orderNames" id="orderNamesLabel">
+                Name(s) on the order:
+            </label>
+
+            <p id="orderNamesHelp" class="input-help">
+                Type the name(s). Add commas if you are picking up more than one order.
+            </p>
+
+            <input type="text" id="orderNames" placeholder="Example: Maria S., John P.">
+
+            <div class="generated-phrase">
+
+                <span id="promptLabel">
+                    Prompt:
+                </span>
+
+                <div id="generatedPhrase">
+                    Select your parking spot and enter the order name(s).
+                </div>
+
+            </div>
+
+            <div class="speech-buttons">
+
+                <button type="button" id="speakPhraseButton" class="speak-button">
+                    🔊 PLAY ENGLISH
+                </button>
+
+                <button type="button" id="speakSlowButton" class="speak-button slow-button">
+                    🐢 PLAY SLOWLY
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <ol start="6">
+
+            <li>
+
+                <div class="action-box orange-box" id="tellEmployee">
+                    Tell the employee your parking spot number AND the name(s) on the order(s) you are picking up.
+                </div>
+
+            </li>
+
+            <li>
+
+                <div class="action-box red-box" id="stayInCar">
+                    Stay in your car/parking space.
+                </div>
+
+                <span id="employeeBringOrder">
+                    An employee will bring the order outside to you.
+                </span>
+
+            </li>
+
+        </ol>
+
+        <div class="important-box">
+
+            <h3 id="importantTitle">IMPORTANT:</h3>
+
+            <p id="important1">
+                Uber Eats, Instacart, and DoorDash drivers cannot come inside the store to pick up orders.
+            </p>
+
+            <p id="important2">
+                You MUST park in one of the designated pickup spaces (1–6) and wait for the order to be brought outside.
+            </p>
+
+        </div>
+
+        <div class="image-section">
+
+            <div class="image-card">
+                <h3 id="whereToPark">WHERE TO PARK</h3>
+                <img src="images/parking-map.png" alt="Parking map">
+            </div>
+
+            <div class="image-card">
+                <h3 id="lookForSign">LOOK FOR THIS SIGN IN THE PARKING LOT</h3>
+                <img src="images/pickup-sign.png" alt="Pickup parking sign">
+            </div>
+
+        </div>
+
+
+        <div class="map-help-section">
+
+            <h3 id="mapQuestion">
+                Need help finding the pickup parking spaces?
+            </h3>
+
+            <p id="mapDescription">
+                Use the live map to navigate directly to the designated pickup area.
+            </p>
+
+            <a href="https://www.google.com/maps/dir/?api=1&destination=40.873965,-73.427333&travelmode=driving"
+                target="_blank" rel="noopener noreferrer" class="live-map-button" id="navigateButton">
+                NAVIGATE TO PICKUP PARKING
+            </a>
+
+        </div>
+
+    </div>
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
